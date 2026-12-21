@@ -1,0 +1,36 @@
+MEKreflect Organization Community Health Repository (MEKreflect/.github)
+Copyright 2026 MEKREFLECT CONSULTANTS DOOEL Skopje
+
+Statutory Entity Details:
+  Legal Entity: MEKREFLECT CONSULTANTS DOOEL Skopje
+  Corporate registry details: provided upon verified official request
+  Contact: info@mekreflect.com
+  Web Legal Record: https://mekreflect.com/legal/
+  Company Record: https://mekreflect.com/company/
+
+Scope and Licensing Boundaries:
+1. This repository (MEKreflect/.github) contains organizational documentation,
+   community-health files, and GitHub issue/pull-request templates. It is
+   licensed under the MIT License in LICENSE.
+2. Public open-source software repositories under https://github.com/MEKreflect
+   (such as ReflectBench) are governed exclusively by their own repository
+   LICENSE files (generally Apache License, Version 2.0) and NOTICE files.
+3. Commercial binary software distributions, enterprise packages, and
+   mutual-NDA deliverables of MEKREFLECT CONSULTANTS DOOEL Skopje are not
+   open-source and are governed solely by executed commercial license
+   agreements or mutual non-disclosure agreements.
+
+Patent Non-Grant Summary:
+The MIT License in LICENSE grants copyright permissions solely for the
+documentation and templates in MEKreflect/.github. No license, right,
+immunity, or covenant not to sue, whether express, implied, by estoppel, or
+otherwise, is granted under patent priority filing MK/P/2026/631 (filed
+20-11-2026; Applicant: MEKREFLECT CONSULTANTS DOOEL Skopje) or any other
+present or future patent or patent application. See PATENTS.md for details.
+
+Trademark Non-Grant Summary:
+Nothing in LICENSE or this repository grants permission to use any trademark,
+service mark, trade name, domain name (mekreflect.com), product name, logo,
+or visual brand asset (including profile/mekreflect-banner.svg) owned by
+MEKREFLECT CONSULTANTS DOOEL Skopje. See TRADEMARKS.md and LEGAL.md for
+details.

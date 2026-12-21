@@ -1,0 +1,35 @@
+name: Bug Report
+description: Report a reproducible technical defect in an open-source MEKreflect repository.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you are reporting a security vulnerability, please stop and follow `SECURITY.md` for private disclosure instead of opening a public issue.
+  - type: input
+    id: version
+    attributes:
+      label: Version or Commit SHA
+      placeholder: e.g. v1.2.0 or 7-character git SHA
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Operating System and Runtime
+      placeholder: e.g. macOS arm64 / Ubuntu 24.04 x86_64, Python 3.12
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal Reproduction Steps
+      description: Provide local offline steps to reproduce the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Expected vs Observed Behavior
+    validations:
+      required: true

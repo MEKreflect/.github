@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 230" width="920" height="230" role="img" aria-label="MEKreflect: Ask first. Act second.">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#060810"/>
+      <stop offset="52%" stop-color="#0c101c"/>
+      <stop offset="82%" stop-color="#191926"/>
+      <stop offset="100%" stop-color="#2b1e16"/>
+    </linearGradient>
+    <radialGradient id="horizonGlow" cx="84%" cy="74%" r="48%">
+      <stop offset="0%" stop-color="#fff2cf" stop-opacity="0.46"/>
+      <stop offset="22%" stop-color="#f0be6a" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#ff9e42" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0b0d14" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7df" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#f0be6a" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff9e42" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="duneFar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#131724"/>
+      <stop offset="65%" stop-color="#1c2030"/>
+      <stop offset="100%" stop-color="#2b211c"/>
+    </linearGradient>
+    <linearGradient id="duneMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d111b"/>
+      <stop offset="60%" stop-color="#151926"/>
+      <stop offset="100%" stop-color="#1f1918"/>
+    </linearGradient>
+    <linearGradient id="duneNear" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#070910"/>
+      <stop offset="70%" stop-color="#0b0e17"/>
+      <stop offset="100%" stop-color="#121118"/>
+    </linearGradient>
+    <linearGradient id="ridgeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0be6a" stop-opacity="0.06"/>
+      <stop offset="48%" stop-color="#dfb978" stop-opacity="0.42"/>
+      <stop offset="76%" stop-color="#fff2cf" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ff9e42" stop-opacity="0.24"/>
+    </linearGradient>
+    <linearGradient id="opticalArc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#7dd3fc" stop-opacity="0.28"/>
+      <stop offset="85%" stop-color="#f0be6a" stop-opacity="0.44"/>
+      <stop offset="100%" stop-color="#f0be6a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="borderStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f0be6a" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ff9e42" stop-opacity="0.42"/>
+    </linearGradient>
+    <clipPath id="frameClip">
+      <rect width="920" height="230" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frameClip)">
+    <rect width="920" height="230" fill="url(#sky)"/>
+    <rect width="920" height="230" fill="url(#horizonGlow)"/>
+
+    <!-- Subtle starfield & coordinate grid -->
+    <g fill="#efebe3" opacity="0.45">
+      <circle cx="94" cy="28" r="0.9"/>
+      <circle cx="182" cy="42" r="0.7"/>
+      <circle cx="298" cy="24" r="1.0"/>
+      <circle cx="412" cy="36" r="0.8"/>
+      <circle cx="528" cy="22" r="0.9"/>
+      <circle cx="604" cy="48" r="0.7"/>
+      <circle cx="816" cy="30" r="1.0"/>
+      <circle cx="868" cy="54" r="0.8"/>
+    </g>
+    <g fill="#7dd3fc" opacity="0.55">
+      <circle cx="672" cy="34" r="1.1"/>
+      <circle cx="744" cy="52" r="0.9"/>
+      <circle cx="242" cy="56" r="0.8"/>
+    </g>
+
+    <!-- Horizon trajectory arcs -->
+    <path d="M 480 240 A 295 295 0 0 1 920 62" fill="none" stroke="url(#opticalArc)" stroke-width="1"/>
+    <path d="M 555 240 A 220 220 0 0 1 912 104" fill="none" stroke="#f0be6a" stroke-opacity="0.18" stroke-width="0.9" stroke-dasharray="3 5"/>
+
+    <!-- Illuminated horizon sun disc -->
+    <circle cx="776" cy="142" r="58" fill="url(#sunCore)"/>
+    <circle cx="776" cy="142" r="16" fill="#fff2cf" opacity="0.82"/>
+    <circle cx="776" cy="142" r="25" fill="none" stroke="#f0be6a" stroke-opacity="0.36" stroke-width="0.8"/>
+
+    <!-- Distant Arrakis dune ridge -->
+    <path d="M 0 164 Q 170 132 348 152 T 690 144 Q 810 136 920 156 L 920 230 L 0 230 Z" fill="url(#duneFar)"/>
+    <path d="M 0 164 Q 170 132 348 152 T 690 144 Q 810 136 920 156" fill="none" stroke="url(#ridgeGold)" stroke-width="1.3"/>
+
+    <!-- Midground illuminated dune sweep -->
+    <path d="M 0 184 Q 210 154 446 172 T 784 158 Q 860 154 920 166 L 920 230 L 0 230 Z" fill="url(#duneMid)"/>
+    <path d="M 0 184 Q 210 154 446 172 T 784 158 Q 860 154 920 166" fill="none" stroke="url(#ridgeGold)" stroke-width="1.1" opacity="0.8"/>
+
+    <!-- Foreground obsidian dune silhouette -->
+    <path d="M 0 202 Q 260 182 528 196 T 920 184 L 920 230 L 0 230 Z" fill="url(#duneNear)"/>
+    <path d="M 0 202 Q 260 182 528 196 T 920 184" fill="none" stroke="#f0be6a" stroke-opacity="0.28" stroke-width="0.9"/>
+
+    <!-- Subtle optical rule line -->
+    <line x1="56" y1="140" x2="606" y2="140" stroke="url(#opticalArc)" stroke-width="1"/>
+
+    <!-- MEKreflect Split-Chevron Emblem and Wordmark (pure vector paths, zero external fonts) -->
+    <g transform="translate(56, 48) scale(2.05)">
+      <path fill="#F6F3EC" fill-rule="evenodd" d="M2 5 L14.8 15.88 V20.12 L2 31 Z M4.8 11.1 L12.9 18 L4.8 24.9 Z"/>
+      <path fill="#F0BE6A" d="M16.6 3.2 L19.4 1 V35 L16.6 32.8 Z"/>
+      <path fill="#F6F3EC" fill-rule="evenodd" d="M34 5 L21.2 15.88 V20.12 L34 31 Z M31.2 11.1 L23.1 18 L31.2 24.9 Z"/>
+      <path fill="#F6F3EC" d="M46 26.5 V9.5 H49.1 L55 19.6 L60.9 9.5 H64 V26.5 H61.2 V14.6 L56.1 23.2 H53.9 L48.8 14.6 V26.5 Z"/>
+      <path fill="#F6F3EC" d="M68.6 9.5 H81.6 V12.2 H71.4 V16.6 H80.2 V19.3 H71.4 V23.8 H81.6 V26.5 H68.6 Z"/>
+      <path fill="#F6F3EC" d="M85.8 9.5 H88.6 V16.8 L96.9 9.5 H100.8 L92.1 17.7 L101.1 26.5 H97.1 L89.8 19.3 L88.6 20.4 V26.5 H85.8 Z"/>
+      <path fill="#F0BE6A" d="M95.8 17.8 L100.7 13.3 V22.3 Z"/>
+      <path fill="#F6F3EC" fill-rule="evenodd" d="M107.2 9.5 H115.7 C119.1 9.5 121.2 11.4 121.2 14.4 C121.2 16.9 119.6 18.6 117.1 19.1 L121.6 26.5 H118.7 L114.5 19.4 H109.6 V26.5 H107.2 Z M109.6 11.8 V17.1 H115.5 C117.6 17.1 118.7 16.1 118.7 14.4 C118.7 12.8 117.6 11.8 115.5 11.8 Z"/>
+      <path fill="#F6F3EC" d="M126 9.5 H138.2 V11.8 H128.4 V16.7 H136.9 V19 H128.4 V24.2 H138.2 V26.5 H126 Z"/>
+      <path fill="#F6F3EC" d="M142.8 9.5 H154.6 V11.8 H145.2 V16.9 H153.4 V19.2 H145.2 V26.5 H142.8 Z"/>
+      <path fill="#F6F3EC" d="M159 9.5 H161.4 V24.2 H170.4 V26.5 H159 Z"/>
+      <path fill="#F6F3EC" d="M174.8 9.5 H187 V11.8 H177.2 V16.7 H185.7 V19 H177.2 V24.2 H187 V26.5 H174.8 Z"/>
+      <path fill="#F6F3EC" d="M205.6 12.3 A8.5 8.6 0 1 0 205.6 23.7 L203.8 22.2 A6.1 6.3 0 1 1 203.8 13.8 Z"/>
+      <path fill="#F6F3EC" d="M209.4 9.5 H223 V11.8 H217.4 V26.5 H215 V11.8 H209.4 Z"/>
+    </g>
+
+    <!-- Monospace mission strip -->
+    <text x="56" y="168" fill="#F0BE6A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.8">ASK FIRST. ACT SECOND.</text>
+    <text x="56" y="191" fill="#CCC6BC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">DETERMINISTIC EXECUTION  |  MEKLABS AI FACTORY  |  SKOPJE  |  MEKREFLECT.COM</text>
+
+    <!-- Corner registration ticks -->
+    <path d="M 16 28 L 16 16 L 28 16" fill="none" stroke="#F0BE6A" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M 904 28 L 904 16 L 892 16" fill="none" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="1.2"/>
+    <path d="M 16 202 L 16 214 L 28 214" fill="none" stroke="#F0BE6A" stroke-opacity="0.45" stroke-width="1.2"/>
+    <path d="M 904 202 L 904 214 L 892 214" fill="none" stroke="#FF9E42" stroke-opacity="0.45" stroke-width="1.2"/>
+  </g>
+
+  <rect x="1" y="1" width="918" height="228" rx="15" fill="none" stroke="url(#borderStroke)" stroke-width="1.2"/>
+</svg>
