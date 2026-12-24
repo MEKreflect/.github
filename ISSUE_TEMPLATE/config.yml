@@ -3,9 +3,6 @@ contact_links:
   - name: Report a Security Vulnerability Privately
     url: https://github.com/MEKreflect/.github/blob/main/SECURITY.md
     about: Do not open a public issue for security bugs. Follow our private disclosure instructions.
-  - name: Join MEKreflect Discussions
-    url: https://github.com/MEKreflect/.github/discussions
-    about: Ask questions, share ideas, or follow project updates with the community.
   - name: MEKreflect Developers Hub
     url: https://mekreflect.com/developers/
     about: Read quickstarts, verification guides, and documentation.

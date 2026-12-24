@@ -2,7 +2,7 @@
 
 ## Protected Marks and Visual Assets
 
-All trademarks, service marks, trade names, domain names, product names, taglines, and visual brand assets listed below are the property of `MEKREFLECT CONSULTANTS DOOEL Skopje` (Apple Developer Organization `MEKREFLEKT KONSULTANTS D.O.O.E.L.`, `TeamIdentifier=UQBGWBWKAD`):
+All trademarks, service marks, trade names, domain names, product names, taglines, and visual brand assets listed below are the property of `MEKREFLECT CONSULTANTS DOOEL Skopje`:
 
 - **Corporate and Brand Names:** `MEKreflect`, `MEKlabs`, `MEKREFLECT CONSULTANTS DOOEL Skopje`, `MEKREFLEKT KONSULTANTS D.O.O.E.L.`
 - **Public Product and Verification Suite Names:** `MEKShield`, `ReflectBench`, `MEKProof`, `MEK-Lang`, `MEKSight`, `MEKPierce`, `MEK-Piercer`, `MEK-PQC`, `MEK-FHE`, `MEK-QChem`

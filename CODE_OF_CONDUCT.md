@@ -16,4 +16,4 @@ All contributors, reviewers, and community participants in `github.com/MEKreflec
 
 ## Reporting
 
-Report conduct concerns privately to `info@mekreflect.com`. Maintainers at `MEKREFLECT CONSULTANTS DOOEL Skopje` review reports promptly and take appropriate moderation action to keep project spaces constructive.
+Report conduct concerns privately to `info@mekreflect.com`. MEKreflect reviews reports promptly and takes appropriate moderation action to keep project spaces constructive.

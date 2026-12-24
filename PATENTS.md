@@ -1,9 +1,8 @@
 # Patent Notice and Non-Grant Statement
 
-## Patent Filing Record
+## Patent Status Record
 
-- **Priority Filing:** `MK/P/2026/631`
-- **Filing Date:** `20-11-2026`
+- **Patent Status:** Patent pending (`MK/P/2026/631`)
 - **Applicant:** `MEKREFLECT CONSULTANTS DOOEL Skopje`
 - **Statutory Registry:** Full corporate registration details provided upon verified official request
 - **Legal Contact:** `info@mekreflect.com`
@@ -12,7 +11,7 @@
 
 The `MEKreflect/.github` repository is licensed under the MIT License (`LICENSE`), which grants copyright permissions solely for the organizational documentation and GitHub templates contained in this repository and contains no express patent license grant.
 
-No license, right, immunity, or covenant not to sue, whether express, implied, by estoppel, or otherwise, is granted under patent priority filing `MK/P/2026/631` or any other present or future patent, patent application, continuation, divisional, PCT filing, or national or regional stage filing owned or controlled by `MEKREFLECT CONSULTANTS DOOEL Skopje`.
+No license, right, immunity, or covenant not to sue, whether express, implied, by estoppel, or otherwise, is granted under patent pending application `MK/P/2026/631` or any other present or future patent, patent application, continuation, divisional, PCT filing, or national or regional stage filing owned or controlled by `MEKREFLECT CONSULTANTS DOOEL Skopje`.
 
 ## Repository and Commercial Boundaries
 

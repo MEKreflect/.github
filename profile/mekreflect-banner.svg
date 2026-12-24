@@ -17,17 +17,17 @@
       <stop offset="45%" stop-color="#f0be6a" stop-opacity="0.55"/>
       <stop offset="100%" stop-color="#ff9e42" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="duneFar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ridgeFar" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#131724"/>
       <stop offset="65%" stop-color="#1c2030"/>
       <stop offset="100%" stop-color="#2b211c"/>
     </linearGradient>
-    <linearGradient id="duneMid" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ridgeMid" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#0d111b"/>
       <stop offset="60%" stop-color="#151926"/>
       <stop offset="100%" stop-color="#1f1918"/>
     </linearGradient>
-    <linearGradient id="duneNear" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="ridgeNear" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#070910"/>
       <stop offset="70%" stop-color="#0b0e17"/>
       <stop offset="100%" stop-color="#121118"/>
@@ -84,16 +84,16 @@
     <circle cx="776" cy="142" r="16" fill="#fff2cf" opacity="0.82"/>
     <circle cx="776" cy="142" r="25" fill="none" stroke="#f0be6a" stroke-opacity="0.36" stroke-width="0.8"/>
 
-    <!-- Distant Arrakis dune ridge -->
-    <path d="M 0 164 Q 170 132 348 152 T 690 144 Q 810 136 920 156 L 920 230 L 0 230 Z" fill="url(#duneFar)"/>
+    <!-- Distant horizon ridge -->
+    <path d="M 0 164 Q 170 132 348 152 T 690 144 Q 810 136 920 156 L 920 230 L 0 230 Z" fill="url(#ridgeFar)"/>
     <path d="M 0 164 Q 170 132 348 152 T 690 144 Q 810 136 920 156" fill="none" stroke="url(#ridgeGold)" stroke-width="1.3"/>
 
-    <!-- Midground illuminated dune sweep -->
-    <path d="M 0 184 Q 210 154 446 172 T 784 158 Q 860 154 920 166 L 920 230 L 0 230 Z" fill="url(#duneMid)"/>
+    <!-- Midground illuminated ridge sweep -->
+    <path d="M 0 184 Q 210 154 446 172 T 784 158 Q 860 154 920 166 L 920 230 L 0 230 Z" fill="url(#ridgeMid)"/>
     <path d="M 0 184 Q 210 154 446 172 T 784 158 Q 860 154 920 166" fill="none" stroke="url(#ridgeGold)" stroke-width="1.1" opacity="0.8"/>
 
-    <!-- Foreground obsidian dune silhouette -->
-    <path d="M 0 202 Q 260 182 528 196 T 920 184 L 920 230 L 0 230 Z" fill="url(#duneNear)"/>
+    <!-- Foreground obsidian ridge silhouette -->
+    <path d="M 0 202 Q 260 182 528 196 T 920 184 L 920 230 L 0 230 Z" fill="url(#ridgeNear)"/>
     <path d="M 0 202 Q 260 182 528 196 T 920 184" fill="none" stroke="#f0be6a" stroke-opacity="0.28" stroke-width="0.9"/>
 
     <!-- Subtle optical rule line -->
@@ -119,7 +119,7 @@
 
     <!-- Monospace mission strip -->
     <text x="56" y="168" fill="#F0BE6A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="1.8">ASK FIRST. ACT SECOND.</text>
-    <text x="56" y="191" fill="#CCC6BC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">DETERMINISTIC EXECUTION  |  MEKLABS AI FACTORY  |  SKOPJE  |  MEKREFLECT.COM</text>
+    <text x="56" y="191" fill="#CCC6BC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="1.2">DETERMINISTIC AGENT CONTROL | LOCAL-FIRST SECURITY | MEKREFLECT.COM</text>
 
     <!-- Corner registration ticks -->
     <path d="M 16 28 L 16 16 L 28 16" fill="none" stroke="#F0BE6A" stroke-opacity="0.55" stroke-width="1.2"/>
