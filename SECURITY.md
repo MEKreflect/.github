@@ -23,7 +23,7 @@ Before running any downloaded MEKreflect binary or benchmark bundle, verify its 
 
 1. **Source Repository Integrity:** Every public code repository ships a root `SHA256SUMS.txt` manifest verifiable with `shasum -a 256 -c SHA256SUMS.txt` (macOS) or `sha256sum -c SHA256SUMS.txt` (Linux).
 2. **macOS Apple Developer ID & Notarization (`MEKreflect/MEKreflect-Releases`):** All official macOS artifacts are signed by `MEKREFLEKT KONSULTANTS D.O.O.E.L.` with Hardened Runtime enabled (see [`LEGAL.md`](LEGAL.md) and [`https://mekreflect.com/legal/#entity-alignment`](https://mekreflect.com/legal/#entity-alignment)). Verify offline:
-   - `codesign --verify --strict --verbose=2 -R 'anchor apple generic and certificate leaf[subject.OU] = "UQBGWBWKAD"' <artifact>`
+   - `codesign --verify --strict --verbose=2 -R '=anchor apple generic and certificate leaf[subject.OU] = "UQBGWBWKAD"' <artifact>`
    - `xcrun stapler validate MEKProof-darwin-arm64.dmg`
    - `spctl --assess --type open --context context:primary-signature -vv MEKProof-darwin-arm64.dmg`
 3. **Post-Quantum Offline Attestation Receipts (`FIPS 204 ML-DSA-87`):** Public signer key SHA-256 fingerprint is pinned at [`https://mekreflect.com/developers/SHA256SUMS`](https://mekreflect.com/developers/SHA256SUMS) (`41741af288a7aa050b3ffe25aeee03eeee02bc1493cdce595a6bf7a99ff2fec1`). See [`https://mekreflect.com/developers/`](https://mekreflect.com/developers/) for the full artifact registry and verification checklist.
